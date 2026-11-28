@@ -1,0 +1,10 @@
+# Blueprint opcional: no Render, "New > Blueprint" e escolha este repositório.
+# (Se preferir, crie o serviço manualmente: veja o README.)
+services:
+  - type: web
+    name: arena-zero
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
